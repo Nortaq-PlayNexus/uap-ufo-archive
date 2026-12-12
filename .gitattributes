@@ -4,3 +4,12 @@
 01_PRIMARY_SOURCE_DOCUMENTS/US_CONGRESS/**/*.tif filter=lfs diff=lfs merge=lfs -text
 01_PRIMARY_SOURCE_DOCUMENTS/ARRB/**/*.tif filter=lfs diff=lfs merge=lfs -text
 05_INTERNATIONAL_UAP_RECORDS/UNITED_KINGDOM/condign-vol-2-1-258.zip filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/**/*.jp2 filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/**/*.tif filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/**/*.tiff filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/README.md -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/DOWNLOAD_MANIFEST.tsv -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/DOWNLOAD_SUMMARY.tsv -text
+01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/VIDEO_REFERENCES.tsv -text
