@@ -11,11 +11,12 @@ This audit distinguishes an empty scaffold from a missing source. A `.gitkeep` f
 - `02_HISTORICAL_UFO_CASES/ROSWELL_1947/` — two official NARA video objects.
 - `02_HISTORICAL_UFO_CASES/OTHER_CASES/` — one Ford Presidential Library UFO-folder PDF and one explicitly labelled sea-serpent political-cartoon image.
 - `03_MODERN_UAP_INCIDENTS/OTHER_INCIDENTS/` — one official NARA UAP PDF.
-- `09_SOURCE_REGISTERS/` and `10_INTEGRITY_AND_AUDITING/` — provenance and validation records for the batch.
+- `07_SEARCHABLE_TEXT/OCR/FBI_Bigfoot/` — 23 bounded OCR/search derivatives linked to the preserved FBI PDF; these are labelled derived, not originals.
+- `09_SOURCE_REGISTERS/` and `10_INTEGRITY_AND_AUDITING/` — provenance and validation records for the batches.
 
 ## Still empty by design
 
-The remaining `.gitkeep` folders are not filled with invented material. They require a bounded, source-backed batch before ingestion: Battelle, Sign/Grudge, Rendlesham, Tehran, Washington 1952, FLIR1/Gimbal/GoFast/Nimitz/USS cases, international country collections, research registers, OCR/transcription layers, and sensor subcollections.
+The remaining `.gitkeep` folders are not filled with invented material. They require a bounded, source-backed batch before ingestion: Battelle, Sign/Grudge, Rendlesham, Tehran, Washington 1952, FLIR1/Gimbal/GoFast/Nimitz/USS cases, international country collections, research registers, transcription layers, and sensor subcollections.
 
 ## Deferred large source set
 
