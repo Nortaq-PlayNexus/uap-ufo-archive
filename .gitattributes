@@ -22,3 +22,6 @@
 07_SEARCHABLE_TEXT/FULL_TEXT_INDEX/CIA_MKNAOMI/**/*.txt -text
 07_SEARCHABLE_TEXT/OCR/NARA_BlueBook_293206371/**/*.txt -text
 07_SEARCHABLE_TEXT/OCR/NARA_BlueBook_646310271/**/*.txt -text
+01_PRIMARY_SOURCE_DOCUMENTS/DOD/AARO/AARO_Historical_Record_Report_Vol_1_2024.pdf filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/DOD/AARO/AARO_FY2025_Consolidated_Annual_Report_on_UAP.pdf filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/NASA/NASA_UAP_Independent_Study_Team_Final_Report_2023.pdf filter=lfs diff=lfs merge=lfs -text

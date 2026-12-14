@@ -3,6 +3,7 @@
 All notable archive-structure and policy changes are recorded here.
 
 ## 2026-12-15
+- Added three official UAP reports (two AARO/DoD reports and the NASA Independent Study Team report), two AARO/DVIDS videos, and two U.S. Navy/DVIDS image web renditions. Added per-file hashes, source URLs, media metadata, rights notes, creator/custodian distinctions, and exact-path LFS rules for the report PDFs.
 - Added one official NARA/US Air Force Project Blue Book-related source PDF for NAID 646310271 plus eight bounded page-level OCR derivatives, with LFS identity, NARA provenance, per-file hashes, and explicit derived-status labels.
 
 ## 2026-12-14
