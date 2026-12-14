@@ -2,6 +2,9 @@
 
 All notable archive-structure and policy changes are recorded here.
 
+## 2026-12-15
+- Added one official NARA/US Air Force Project Blue Book-related source PDF for NAID 646310271 plus eight bounded page-level OCR derivatives, with LFS identity, NARA provenance, per-file hashes, and explicit derived-status labels.
+
 ## 2026-12-14
 - Added five bounded NARA Project Bluebook artifact OCR derivatives under `07_SEARCHABLE_TEXT/OCR`, linked to preserved NAID 293206371 source media with source LFS identity, NARA URLs, per-file hashes, and explicit derived-status labels.
 - Added four bounded CIA MKNAOMI searchable-text derivatives under `07_SEARCHABLE_TEXT/FULL_TEXT_INDEX`, linked to preserved official CIA PDFs with source LFS OIDs, per-file hashes, and explicit derived-status labels.
