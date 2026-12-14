@@ -3,6 +3,7 @@
 All notable archive-structure and policy changes are recorded here.
 
 ## 2026-12-14
+- Added five bounded NARA Project Bluebook artifact OCR derivatives under `07_SEARCHABLE_TEXT/OCR`, linked to preserved NAID 293206371 source media with source LFS identity, NARA URLs, per-file hashes, and explicit derived-status labels.
 - Added four bounded CIA MKNAOMI searchable-text derivatives under `07_SEARCHABLE_TEXT/FULL_TEXT_INDEX`, linked to preserved official CIA PDFs with source LFS OIDs, per-file hashes, and explicit derived-status labels.
 - Added 23 bounded FBI Bigfoot OCR/search derivatives under `07_SEARCHABLE_TEXT/OCR`, with source linkage, per-file hashes, and explicit derived-status labels.
 - Narrowed the FBI LFS rule to the new Bigfoot path and regenerated the portal manifest; the current tree now indexes 5,401 archive records (1,422 PDFs and 3,890 visual records).

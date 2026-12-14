@@ -20,3 +20,4 @@
 03_MODERN_UAP_INCIDENTS/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 07_SEARCHABLE_TEXT/OCR/FBI_Bigfoot/**/*.txt -text
 07_SEARCHABLE_TEXT/FULL_TEXT_INDEX/CIA_MKNAOMI/**/*.txt -text
+07_SEARCHABLE_TEXT/OCR/NARA_BlueBook_293206371/**/*.txt -text
