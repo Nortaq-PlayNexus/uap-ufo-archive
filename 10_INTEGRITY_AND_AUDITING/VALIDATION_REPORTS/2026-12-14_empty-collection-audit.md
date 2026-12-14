@@ -12,6 +12,7 @@ This audit distinguishes an empty scaffold from a missing source. A `.gitkeep` f
 - `02_HISTORICAL_UFO_CASES/OTHER_CASES/` — one Ford Presidential Library UFO-folder PDF and one explicitly labelled sea-serpent political-cartoon image.
 - `03_MODERN_UAP_INCIDENTS/OTHER_INCIDENTS/` — one official NARA UAP PDF.
 - `07_SEARCHABLE_TEXT/OCR/FBI_Bigfoot/` — 23 bounded OCR/search derivatives linked to the preserved FBI PDF; these are labelled derived, not originals.
+- `07_SEARCHABLE_TEXT/FULL_TEXT_INDEX/CIA_MKNAOMI/` — four bounded searchable-text derivatives linked to four preserved official CIA PDFs; these are labelled derived, not originals.
 - `09_SOURCE_REGISTERS/` and `10_INTEGRITY_AND_AUDITING/` — provenance and validation records for the batches.
 
 ## Still empty by design
