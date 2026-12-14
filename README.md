@@ -3,7 +3,7 @@
 A preservation-first, source-traceable archive of publicly releasable UFO / UAP records, government documents, historical case material, media, and research outputs.
 
 **Repository:** `Nortaq-PlayNexus/uap-ufo-archive`  
-**Status:** Archive framework initialized; document ingestion has not yet been performed.
+**Status:** Active preservation archive; the current main snapshot contains 5,401 tracked archive paths across the 12 archive sectors.
 
 ## Mission
 
@@ -43,9 +43,17 @@ Preserve and organise source material without confusing the existence of a recor
 
 Use stable archive identifiers such as `UAP-000001`. IDs are never recycled. The master register is the index of record; filenames are descriptive and may not be unique.
 
-## Initial state
+## Current snapshot
 
-This commit establishes the directory structure, policies, and empty registers. It does **not** claim that any documents have been collected, authenticated, OCR-processed, or independently verified. Empty collection folders contain `.gitkeep` placeholders.
+The current main snapshot contains 5,401 tracked paths under the 12 archive sectors, including 5,330 primary-source paths, 1,422 PDFs, and 3,890 visual records after extension classification. These counts describe repository contents, not authenticity or evidentiary conclusions. Source provenance and verification remain document-specific.
+
+## Public portal
+
+The archive is published as a static, searchable portal at [nortaq-playnexus.github.io/uap-ufo-archive](https://nortaq-playnexus.github.io/uap-ufo-archive/). GitHub Actions rebuilds its generated browser index from the committed tree on every push; `archive-data.js` is a generated convenience artifact, not the source of record.
+
+## Historical bootstrap note
+
+The initial repository commit established the directory structure, policies, and empty registers. Its statement that no documents had yet been collected describes that bootstrap state only; subsequent additive ingestion commits preserve source batches without changing the archive rules.
 
 ## Contributing
 

@@ -2,6 +2,10 @@
 
 All notable archive-structure and policy changes are recorded here.
 
+## 2026-12-14
+- Synchronized portal format detection with the current archive tree, including JP2 visual records and TSV registers.
+- Updated repository status documentation and recorded the public portal build relationship.
+
 ## 2026-12-12
 - Initialized the repository framework and directory structure.
 - Added archive methodology, source-handling policies, naming standards, and empty register templates.
