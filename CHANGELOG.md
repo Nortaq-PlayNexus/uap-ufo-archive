@@ -3,6 +3,7 @@
 All notable archive-structure and policy changes are recorded here.
 
 ## 2026-12-14
+- Narrowed the FBI LFS rule to the new Bigfoot path and regenerated the portal manifest; the current tree now indexes 5,401 archive records (1,422 PDFs and 3,890 visual records).
 - Added eight verified official NARA/FBI binary originals (1,074,863,769 bytes) into the relevant historical, modern-UAP, and FBI collections with LFS rules and a provenance register.
 - Synchronized portal format detection with the current archive tree, including JP2 visual records and TSV registers.
 - Updated repository status documentation and recorded the public portal build relationship.

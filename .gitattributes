@@ -14,7 +14,7 @@
 01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/DOWNLOAD_SUMMARY.tsv -text
 01_PRIMARY_SOURCE_DOCUMENTS/US_AIR_FORCE/Project_Blue_Book/VIDEO_REFERENCES.tsv -text
 *.mp4 filter=lfs diff=lfs merge=lfs -text
-01_PRIMARY_SOURCE_DOCUMENTS/FBI/**/*.pdf filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/FBI/Bigfoot/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 02_HISTORICAL_UFO_CASES/**/*.pdf filter=lfs diff=lfs merge=lfs -text
 02_HISTORICAL_UFO_CASES/**/*.jpg filter=lfs diff=lfs merge=lfs -text
 03_MODERN_UAP_INCIDENTS/**/*.pdf filter=lfs diff=lfs merge=lfs -text
