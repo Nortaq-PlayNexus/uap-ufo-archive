@@ -3,7 +3,7 @@
 A preservation-first, source-traceable archive of publicly releasable UFO / UAP records, government documents, historical case material, media, and research outputs.
 
 **Repository:** `Nortaq-PlayNexus/uap-ufo-archive`  
-**Status:** Active preservation archive; the current main snapshot contains 5,469 tracked archive paths across the 12 archive sectors.
+**Status:** Active preservation archive; the current main snapshot contains 5,474 tracked archive paths across the 12 archive sectors.
 
 ## Mission
 
@@ -45,7 +45,7 @@ Use stable archive identifiers such as `UAP-000001`. IDs are never recycled. The
 
 ## Current snapshot
 
-The current main snapshot contains 5,469 tracked paths under the 12 archive sectors, including 5,334 primary-source paths, 1,429 PDFs, and 3,899 visual records after extension classification. These counts describe repository contents, not authenticity or evidentiary conclusions. Source provenance and verification remain document-specific.
+The current main snapshot contains 5,474 tracked paths under the 12 archive sectors, including 5,335 primary-source paths, 1,430 PDFs, and 3,901 visual records after extension classification. These counts describe repository contents, not authenticity or evidentiary conclusions. Source provenance and verification remain document-specific.
 
 ## Public portal
 
