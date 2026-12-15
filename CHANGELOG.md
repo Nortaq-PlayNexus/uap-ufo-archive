@@ -2,6 +2,9 @@
 
 All notable archive-structure and policy changes are recorded here.
 
+## 2026-12-16
+- Added two official AARO/DVIDS videos (DOW-UAP-PR166 and LLE-UAP-PR004), preserving DVIDS-hosted source objects with exact hashes, page-linked provenance, media metadata, rights notes, and creator/custodian distinctions.
+
 ## 2026-12-15
 - Added one official NASA UAP Independent Study Team Terms of Reference PDF and two official AARO/DVIDS videos (DOW-UAP-PR104 and PR134), with exact source hashes, page-linked provenance, media metadata, rights notes, and LFS tracking.
 - Added three official UAP reports (two AARO/DoD reports and the NASA Independent Study Team report), two AARO/DVIDS videos, and two U.S. Navy/DVIDS image web renditions. Added per-file hashes, source URLs, media metadata, rights notes, creator/custodian distinctions, and exact-path LFS rules for the report PDFs.
