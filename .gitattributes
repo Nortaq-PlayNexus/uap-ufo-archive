@@ -27,3 +27,4 @@
 01_PRIMARY_SOURCE_DOCUMENTS/NASA/NASA_UAP_Independent_Study_Team_Final_Report_2023.pdf filter=lfs diff=lfs merge=lfs -text
 01_PRIMARY_SOURCE_DOCUMENTS/NASA/NASA_UAP_Independent_Study_Team_Terms_of_Reference_2023.pdf filter=lfs diff=lfs merge=lfs -text
 01_PRIMARY_SOURCE_DOCUMENTS/DOD/AARO/*.pdf filter=lfs diff=lfs merge=lfs -text
+01_PRIMARY_SOURCE_DOCUMENTS/NSA/*.pdf filter=lfs diff=lfs merge=lfs -text
